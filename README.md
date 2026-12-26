@@ -10,6 +10,7 @@
 </div>
 
 > EN: A lightweight Linux utility that makes any application launch silently minimized at login via a single click or drag-and-drop, and removes all hooks cleanly when triggered again.
+
 > VI: Tiện ích gọn nhẹ trên Linux giúp mọi ứng dụng tự khởi động ẩn khi đăng nhập chỉ qua một lần nhấp hoặc kéo-thả, và tự dọn sạch toàn bộ cấu hình khi kích hoạt lại.
 
 ---
@@ -48,21 +49,22 @@
 
 ---
 
-1. Download & Prepare / Tải về và cấp quyền: Grab the latest TEN_FILE_SCRIPT from the Releases section on the right sidebar and make it executable with chmod +x TEN_FILE_SCRIPT. (Tải tệp mới nhất ở mục Releases phía cột bên phải và cấp quyền thực thi bằng dòng lệnh.)
+1. Download & Prepare / Tải về và cấp quyền: Grab the latest Universal_Autostart_Toggle_Tool.sh from the Releases section on the right sidebar and make it executable with chmod +x Universal_Autostart_Toggle_Tool.sh. (Tải tệp mới nhất ở mục Releases phía cột bên phải và cấp quyền thực thi bằng dòng lệnh.)
    
-2. Choose Launch Mode / Chọn cách khởi chạy: Run ./TEN_FILE_SCRIPT to open the graphical app picker, drag any desktop shortcut onto the file, or pass --pin to place a drop-target icon on your panel. (Chạy trực tiếp để mở danh sách chọn bằng giao diện, kéo thả lối tắt ứng dụng vào tệp, hoặc thêm tham số ghim biểu tượng lên thanh công cụ.)
+2. Choose Launch Mode / Chọn cách khởi chạy: Run ./Universal_Autostart_Toggle_Tool.sh to open the graphical app picker, drag any desktop shortcut onto the file, or pass --pin to place a drop-target icon on your panel. (Chạy trực tiếp để mở danh sách chọn bằng giao diện, kéo thả lối tắt ứng dụng vào tệp, hoặc thêm tham số ghim biểu tượng lên thanh công cụ.)
    
 3. Toggle or Unpin / Gỡ bỏ hoặc dọn dẹp: Trigger the same app again to remove its hidden autostart setup, or run with --unpin to remove the panel launcher. (Kích hoạt lại với chính ứng dụng đó để xóa cấu hình chạy ẩn, hoặc chạy kèm tham số gỡ ghim để dọn sạch lối tắt.)
-
    
 <div align="center">
 <a href="https://github.com/dinoking-iot/universal-linux-autostart-hide-tool/releases/latest">
 <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
 </a>
 </div>
-
+<br>
 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
 • Developer / Tác giả: dinoking
+
 • Issue Reports / Báo cáo sự cố: Share diagnostic files from your Documents folder on GitHub Issues or with the community at facebook.com. (Gửi tệp nhật ký chẩn đoán trong thư mục Documents tại mục GitHub Issues hoặc nhóm hỗ trợ trên Facebook.)
+
 If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
