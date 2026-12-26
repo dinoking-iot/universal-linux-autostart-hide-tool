@@ -62,7 +62,7 @@
 </div>
 <br>
 🤝 Community & Feedback / Cộng đồng & Phản hồi
-<br>
+
 • Developer / Tác giả: dinoking
 
 • Issue Reports / Báo cáo sự cố: Share diagnostic files from your Documents folder on GitHub Issues or with the community at facebook.com. (Gửi tệp nhật ký chẩn đoán trong thư mục Documents tại mục GitHub Issues hoặc nhóm hỗ trợ trên Facebook.)
