@@ -1,100 +1,68 @@
 <div align="center">
-
-# 🚀 Universal Autostart Toggle Tool (v3.6)
-### Công cụ Bật/Tắt Tự Chạy Ẩn Đa Nền Tảng cho Linux
-
-[![Linux](https://shields.io)](#)
-[![KDE Plasma](https://shields.io)](#)
-[![Shell Script](https://shields.io)](#)
-[![License](https://shields.io)](#)
-
-**One-click or drag-and-drop utility to make any Linux app launch silently minimized at login — and run it again to cleanly remove.**  
-*Tiện ích một chạm hoặc kéo-thả giúp bất kỳ ứng dụng Linux nào tự khởi động ẩn khi đăng nhập — và chạy lại lần nữa để gỡ bỏ hoàn toàn.*
-
+<h1>👻 Universal Autostart Toggle Tool</h1>
+<p>
+<img src="https://img.shields.io/badge/Platform-All_Linux_Distros-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Platform" />
+<img src="https://img.shields.io/badge/Desktop-KDE_Plasma_Wayland_%2B_X11-1D99F3?style=for-the-badge&logo=kde&logoColor=white" alt="Desktop" />
+<img src="https://img.shields.io/badge/Version-v3.6-blue?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/badge/Support-Native_%2B_Flatpak-4EAA25?style=for-the-badge&logo=flatpak&logoColor=white" alt="Support" />
+<img src="https://img.shields.io/badge/Mode-One--Step_Smart_Toggle-orange?style=for-the-badge" alt="Mode" />
+</p>
 </div>
 
----
-
-## ✨ Key Features / Tính năng nổi bật
-
-* 🔄 **Smart One-Step Toggle / Bật-Tắt thông minh chỉ với 1 bước**  
-  Run once to enable hidden autostart; run again with the same app to remove all generated hooks, runners, and logs.  
-  *Chạy lần đầu để bật chế độ tự chạy ẩn; chạy lại với chính ứng dụng đó để tự động dọn dẹp và gỡ bỏ toàn bộ cấu hình.*
-
-* 🪟 **Native Wayland & X11 Window Hiding / Ẩn cửa sổ chuẩn trên cả Wayland & X11**  
-  Automatically injects a temporary, self-cleaning **KWin D-Bus script** on KDE Wayland (no extra packages needed) and falls back to `xdotool` / `kdotool` / `kdocker` on X11 & XWayland.  
-  *Tự động nạp script **KWin D-Bus** tạm thời và tự dọn dẹp trên KDE Wayland (không cần cài thêm gói), đồng thời hỗ trợ `xdotool` / `kdotool` / `kdocker` cho X11 & XWayland.*
-
-* 🎯 **Smart App Detection & Flatpak Support / Nhận diện thông minh & Hỗ trợ Flatpak**  
-  Distinguishes native apps (like native Discord with `--start-minimized`) from browser web-apps, strips Flatpak field codes (`@@u @@`), and differentiates duplicate app names automatically.  
-  *Phân biệt chính xác ứng dụng gốc (như Discord bản gốc dùng cờ `--start-minimized`) với web-app trình duyệt, tự động lọc mã Flatpak (`@@u @@`) và phân tách các ứng dụng trùng tên.*
-
-* 📌 **Auto-Pin to KDE Task Manager / Tự động ghim vào thanh Taskbar KDE**  
-  Automatically pins hidden apps to the Plasma Task Manager so they don't vanish when closed, and safely unpins them on removal (only if pinned by this tool).  
-  *Tự động ghim ứng dụng chạy ẩn lên thanh Taskbar của KDE Plasma để tránh bị mất biểu tượng khi đóng, và tự gỡ ghim khi tắt (chỉ gỡ nếu do chính công cụ này ghim).*
-
-* 🖥️ **Interactive App Picker & Menu Launcher / Danh sách chọn trực quan & Ghim ra Menu**  
-  Launch without arguments to open a clean GUI picker (`kdialog` / `zenity` / `yad`), or use `--pin` to create a Start Menu / Panel launcher that accepts drag-and-drop `.desktop` files.  
-  *Chạy không kèm tham số để mở danh sách chọn ứng dụng bằng giao diện (`kdialog` / `zenity` / `yad`), hoặc dùng cờ `--pin` để tạo lối tắt trên Menu/Panel hỗ trợ kéo-thả trực tiếp file `.desktop`.*
-
-* 📊 **System Tray Monitor & Clean Diagnostic Logs / Biểu tượng khay hệ thống & Nhật ký gọn gàng**  
-  Includes a lightweight tray icon for quick log access, separating full app output (`~/Documents/autostart_<app>.log`) from filtered critical errors (`~/Documents/autostart_toggle.log`).  
-  *Tích hợp biểu tượng dưới khay hệ thống để xem nhanh nhật ký, tách biệt log chi tiết của từng app (`~/Documents/autostart_<app>.log`) khỏi log lỗi chính (`~/Documents/autostart_toggle.log`).*
+> EN: A lightweight Linux utility that makes any application launch silently minimized at login via a single click or drag-and-drop, and removes all hooks cleanly when triggered again.
+> VI: Tiện ích gọn nhẹ trên Linux giúp mọi ứng dụng tự khởi động ẩn khi đăng nhập chỉ qua một lần nhấp hoặc kéo-thả, và tự dọn sạch toàn bộ cấu hình khi kích hoạt lại.
 
 ---
 
-## 🚀 Quick Start & Usage / Hướng dẫn sử dụng nhanh
+📊 Technical Specs / Thông số kỹ thuật
 
-### 1. Make Executable / Cấp quyền thực thi
+---
 
-```bash
-chmod +x Universal_Autostart_Toggle_Tool.sh
-```
+• Display Protocols / Giao thức hiển thị: KDE Wayland (KWin D-Bus) and X11 / XWayland (Tự nạp mã ẩn cửa sổ trên KDE Wayland và hỗ trợ đầy đủ X11)
 
-2. Choose Your Preferred Mode / Chọn cách sử dụng phù hợp
+• App Compatibility / Tương thích ứng dụng: Native desktop apps, Electron clients, browser web-apps, and Flatpak (Nhận diện tốt ứng dụng gốc, web-app và gói Flatpak)
 
-Command / Lệnh	Action / Chức năng
-./Universal_Autostart_Toggle_Tool.sh
-	GUI App Picker: Opens a searchable window to pick an installed app to toggle.
-Mở hộp thoại giao diện để chọn ứng dụng muốn bật/tắt tự chạy ẩn.
-./Universal_Autostart_Toggle_Tool.sh /path/to/app.desktop
-	Direct / Drag & Drop: Pass a .desktop file path or drag-and-drop it directly onto the script.
-Truyền đường dẫn hoặc kéo-thả trực tiếp file .desktop vào script.
-./Universal_Autostart_Toggle_Tool.sh --pin
-	Create Menu Launcher: Installs a launcher in your Application Menu (and pins it to KDE Panel) so you can drop .desktop files onto it anytime.
-Tạo lối tắt trong Menu ứng dụng (và ghim lên thanh Panel KDE) để kéo-thả file tiện lợi.
-./Universal_Autostart_Toggle_Tool.sh --unpin
-	Remove Launcher: Cleanly removes the menu launcher and helper copy.
-Gỡ bỏ hoàn toàn lối tắt đã tạo khỏi Menu và hệ thống.
+• Taskbar & Tray / Thanh tác vụ & Khay: Auto-pin to Plasma Task Manager and tray log monitor (Tự ghim ứng dụng lên thanh tác vụ và tích hợp biểu tượng xem nhật ký)
 
+• Timing & Logs / Thời gian chờ & Nhật ký: 6-second default settle delay with separated logs in ~/Documents/ (Chờ 6 giây sau đăng nhập và tách riêng nhật ký lỗi trong thư mục Documents)
 
-⚙️ How It Works / Cơ chế hoạt động
+---
 
-1. Input & Validation / Kiểm tra đầu vào: Decodes file:// or applications: URIs, resolves duplicate .desktop entries, and parses the [Desktop Entry] block safely.
-Giải mã đường dẫn file:// hoặc applications:, xử lý trùng tên file .desktop và trích xuất thông tin chuẩn xác.
-2. Runner Generation / Tạo trình khởi chạy riêng: Builds an isolated wrapper script in ~/.local/bin/<app>-runner.sh with shell-escaped parameters (printf %q) and a desktop settle delay (AUTOSTART_DELAY=6).
-Tạo script chạy độc lập tại ~/.local/bin/<app>-runner.sh được mã hóa ký tự an toàn (printf %q) kèm độ trễ chờ hệ thống ổn định (AUTOSTART_DELAY=6).
-3. Window Minimization / Thu nhỏ cửa sổ tự động:
-	• KDE Wayland: Loads a transient KWin JavaScript watcher via busctl that catches the first matching window and sets w.minimized = true, then immediately unloads itself.
-Nạp script KWin tạm thời qua busctl để bắt cửa sổ đầu tiên khớp tên và thu nhỏ ngay lập tức, sau đó tự giải phóng.
-	• X11 / XWayland: Matches window class via xdotool / kdotool (or docks to tray if kdocker is available).
-Tìm lớp cửa sổ qua xdotool / kdotool để thu nhỏ (hoặc đưa vào khay hệ thống nếu có kdocker).
-4. Autostart Hook / Đăng ký khởi động: Writes a clean XDG entry to ~/.config/autostart/<app>-hidden-autostart.desktop.
-Tạo file cấu hình XDG chuẩn tại ~/.config/autostart/<app>-hidden-autostart.desktop.
+✨ Key Highlights / Điểm nổi bật
 
-🛠️ Environment Variables & Logs / Biến môi trường & Nhật ký lỗi
+---
 
-• Custom Timing / Tùy chỉnh thời gian chờ:
-You can override the default startup delay (6s) or window wait cycles (120 × 0.5s = 60s) before launching:
-Bạn có thể thay đổi độ trễ khởi động mặc định (6 giây) hoặc số lần quét cửa sổ (120 × 0.5s = 60s):bash
-AUTOSTART_DELAY=10 AUTOSTART_HIDE_TRIES=160 ./Universal_Autostart_Toggle_Tool.sh
+• One-Step Smart Toggle / Bật-tắt thông minh một bước: Run the tool once with an application to enable silent startup, and trigger it again with the same app to remove all generated wrappers and startup entries. (Chạy một lần với ứng dụng để bật tự khởi động ẩn, kích hoạt lại với chính ứng dụng đó để xóa sạch mọi tệp cấu hình đã tạo.)
 
-• Diagnostic Logs / Xem nhật ký chẩn đoán:
-	• Main tool log / Nhật ký chính của công cụ: ~/Documents/autostart_toggle.log
-	• Per-app output log / Nhật ký đầu ra riêng từng ứng dụng: ~/Documents/autostart_<app>.log
+• Wayland & X11 Window Hiding / Ẩn cửa sổ trên cả Wayland & X11: Loads a temporary window-minimizing script on KDE Wayland without extra dependencies, and supports standard window utilities on X11 sessions. (Nạp đoạn mã thu nhỏ cửa sổ tạm thời trên KDE Wayland mà không cần cài thêm gói, đồng thời tương thích công cụ cửa sổ chuẩn trên X11.)
 
-📋 Requirements / Yêu cầu hệ thống
+• Native & Flatpak Detection / Nhận diện ứng dụng gốc & Flatpak: Separates standard desktop software from browser web-apps, cleans up Flatpak launch parameters, and handles duplicate application names accurately. (Phân biệt rõ phần mềm gốc với ứng dụng web, tự lọc tham số khởi chạy của Flatpak và xử lý chính xác các ứng dụng trùng tên.)
 
-• Core / Cơ bản: bash, dbus (busctl for KDE Plasma), libnotify (notify-send for desktop notifications).
-• GUI Picker & Tray (at least one) / Hộp thoại & Khay hệ thống (cần ít nhất 1): kdialog, zenity, yad, or python3 with PyQt5/PyQt6.
-• X11 Window Hiding (auto-installed if missing) / Ẩn cửa sổ trên X11 (tự cài nếu thiếu): xdotool (optional: kdotool, kdocker).
+• Auto-Pin to Taskbar / Tự động ghim lên thanh tác vụ: Pins hidden applications to your KDE task manager so they remain accessible when minimized, and unpins them cleanly upon removal. (Tự động ghim ứng dụng chạy ẩn lên thanh tác vụ của KDE để dễ mở lại, và tự gỡ ghim khi tắt chế độ chạy ẩn.)
+
+• Interactive Picker & Tray Logs / Danh sách chọn & Nhật ký khay hệ thống: Launch without arguments for a searchable app selection dialog, create a drop-target launcher on your menu, and inspect separated error logs from the system tray. (Mở hộp thoại chọn ứng dụng khi chạy trực tiếp, hỗ trợ ghim lối tắt kéo-thả ra menu và xem nhật ký lỗi riêng biệt ngay dưới khay hệ thống.)
+
+---
+
+🚀 Installation Guide / Hướng dẫn cài đặt
+
+---
+
+1. Download & Prepare / Tải về và cấp quyền: Grab the latest TEN_FILE_SCRIPT from the Releases section on the right sidebar and make it executable with chmod +x TEN_FILE_SCRIPT. (Tải tệp mới nhất ở mục Releases phía cột bên phải và cấp quyền thực thi bằng dòng lệnh.)
+   
+2. Choose Launch Mode / Chọn cách khởi chạy: Run ./TEN_FILE_SCRIPT to open the graphical app picker, drag any desktop shortcut onto the file, or pass --pin to place a drop-target icon on your panel. (Chạy trực tiếp để mở danh sách chọn bằng giao diện, kéo thả lối tắt ứng dụng vào tệp, hoặc thêm tham số ghim biểu tượng lên thanh công cụ.)
+   
+3. Toggle or Unpin / Gỡ bỏ hoặc dọn dẹp: Trigger the same app again to remove its hidden autostart setup, or run with --unpin to remove the panel launcher. (Kích hoạt lại với chính ứng dụng đó để xóa cấu hình chạy ẩn, hoặc chạy kèm tham số gỡ ghim để dọn sạch lối tắt.)
+
+   
+<div align="center">
+<a href="https://github.com/dinoking-iot/universal-linux-autostart-hide-tool/releases/latest">
+<img src="https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
+</a>
+</div>
+
+🤝 Community & Feedback / Cộng đồng & Phản hồi
+
+• Developer / Tác giả: dinoking
+• Issue Reports / Báo cáo sự cố: Share diagnostic files from your Documents folder on GitHub Issues or with the community at facebook.com. (Gửi tệp nhật ký chẩn đoán trong thư mục Documents tại mục GitHub Issues hoặc nhóm hỗ trợ trên Facebook.)
+If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
