@@ -46,12 +46,12 @@
 ## 🚀 Quick Start & Usage / Hướng dẫn sử dụng nhanh
 
 ### 1. Make Executable / Cấp quyền thực thi
+
 ```bash
 chmod +x Universal_Autostart_Toggle_Tool.sh
-Use code with caution.
+```
 
 2. Choose Your Preferred Mode / Chọn cách sử dụng phù hợp
-
 
 Command / Lệnh	Action / Chức năng
 ./Universal_Autostart_Toggle_Tool.sh
@@ -88,7 +88,7 @@ Tạo file cấu hình XDG chuẩn tại ~/.config/autostart/<app>-hidden-autost
 You can override the default startup delay (6s) or window wait cycles (120 × 0.5s = 60s) before launching:
 Bạn có thể thay đổi độ trễ khởi động mặc định (6 giây) hoặc số lần quét cửa sổ (120 × 0.5s = 60s):bash
 AUTOSTART_DELAY=10 AUTOSTART_HIDE_TRIES=160 ./Universal_Autostart_Toggle_Tool.sh
-Use code with caution.
+
 • Diagnostic Logs / Xem nhật ký chẩn đoán:
 	• Main tool log / Nhật ký chính của công cụ: ~/Documents/autostart_toggle.log
 	• Per-app output log / Nhật ký đầu ra riêng từng ứng dụng: ~/Documents/autostart_<app>.log
