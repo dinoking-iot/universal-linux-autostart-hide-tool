@@ -3,7 +3,7 @@
 <p>
 <img src="https://img.shields.io/badge/Platform-All_Linux_Distros-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Platform" />
 <img src="https://img.shields.io/badge/Desktop-KDE_Plasma_Wayland_%2B_X11-1D99F3?style=for-the-badge&logo=kde&logoColor=white" alt="Desktop" />
-<img src="https://img.shields.io/badge/Version-v3.6-blue?style=for-the-badge" alt="Version" />
+<img src="https://img.shields.io/github/v/release/dinoking-iot/universal-linux-autostart-hide-tool?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />
 <img src="https://img.shields.io/badge/Support-Native_%2B_Flatpak-4EAA25?style=for-the-badge&logo=flatpak&logoColor=white" alt="Support" />
 <img src="https://img.shields.io/badge/Mode-One--Step_Smart_Toggle-orange?style=for-the-badge" alt="Mode" />
 </p>
@@ -54,13 +54,17 @@
 2. Choose Launch Mode / Chọn cách khởi chạy: Run ./Universal_Autostart_Toggle_Tool.sh to open the graphical app picker, drag any desktop shortcut onto the file, or pass --pin to place a drop-target icon on your panel. (Chạy trực tiếp để mở danh sách chọn bằng giao diện, kéo thả lối tắt ứng dụng vào tệp, hoặc thêm tham số ghim biểu tượng lên thanh công cụ.)
    
 3. Toggle or Unpin / Gỡ bỏ hoặc dọn dẹp: Trigger the same app again to remove its hidden autostart setup, or run with --unpin to remove the panel launcher. (Kích hoạt lại với chính ứng dụng đó để xóa cấu hình chạy ẩn, hoặc chạy kèm tham số gỡ ghim để dọn sạch lối tắt.)
-   
+
+---
+
 <div align="center">
 <a href="https://github.com/dinoking-iot/universal-linux-autostart-hide-tool/releases/latest">
 <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
 </a>
 </div>
-<br>
+
+---
+
 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
 • Developer / Tác giả: dinoking
